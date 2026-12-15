@@ -87,9 +87,38 @@ form.addEventListener("submit", async function (event) {
 
 
   // Step 2: put the form values in an object and send it to Supabase.
+const newReview = {
+  name: document.getElementById("review-name").value,
+  menu_item: document.getElementById("review-item").value,
+  rating: Number(document.getElementById("review-rating").value),
+  comment: document.getElementById("review-comment").value
+};
+console.log(newReview);
 
 
-  // Step 5: unlock the button.
+const response = await fetch(SUPABASE_URL + "/rest/v1/reviews", {
+  method: "POST",
+  headers: {
+    apikey: SUPABASE_KEY,
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify(newReview)
+});
+ 
+console.log("Status " + response.status);
+
+
+if (response.ok) {
+  message.textContent = "Thanks! Your review will show after the owner approves it.";
+  form.reset();
+} else {
+  const error = await response.json();
+  console.log(error);
+  message.textContent = "Sorry, your review did not post. Try again.";
+}
+
+
+// Step 5: unlock the button.
 
 
 });
