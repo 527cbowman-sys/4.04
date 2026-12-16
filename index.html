@@ -84,10 +84,39 @@
                 </select>
               </div>
 
+            
+
               <div class="mb-3">
                 <label for="review-comment" class="form-label">Your review</label>
                 <textarea id="review-comment" class="form-control" rows="3" required></textarea>
               </div>
+
+              <div class="mb-3">
+                <label for="review-dine_in" class="form-label">Dine-in or Takeout?</label>
+                <select id="review-dine_in" class="form-select" required>
+                  <option value="">Choose an option</option>
+                  <option value="dine_in">Dine-in</option>
+                  <option value="takeout">Takeout</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="review-visit" class="form-label">When did you visit?</label>
+                <input type="date" id="review-visit" class="form-control" required>
+              </div>
+
+
+              <div class="mb-3">
+                <label for="review-order_again" class="form-label">Would you visit again?</label>
+                <select id="review-order_again" class="form-select" required>
+                  <option value="">Choose an option</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+
+
+
 
               <!-- Step 6: your new fields go here -->
 

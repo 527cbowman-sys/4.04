@@ -93,7 +93,10 @@ const newReview = {
   name: document.getElementById("review-name").value,
   menu_item: document.getElementById("review-item").value,
   rating: Number(document.getElementById("review-rating").value),
-  comment: document.getElementById("review-comment").value
+  comment: document.getElementById("review-comment").value,
+  dine_in: document.getElementById("review-dine_in").value,
+  visit: document.getElementById("review-visit").value,
+  order_again: document.getElementById("review-order_again").value
 };
 console.log(newReview);
 
