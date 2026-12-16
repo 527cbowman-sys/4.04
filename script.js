@@ -84,6 +84,8 @@ form.addEventListener("submit", async function (event) {
   event.preventDefault();
 
   // Step 5: lock the button so the review only posts once.
+button.disabled = true;
+message.textContent = "Sending...";
 
 
   // Step 2: put the form values in an object and send it to Supabase.
@@ -119,6 +121,6 @@ if (response.ok) {
 
 
 // Step 5: unlock the button.
-
+button.disabled = false;
 
 });
